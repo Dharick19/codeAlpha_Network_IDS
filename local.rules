@@ -8,9 +8,11 @@ detection_filter:track by_src,count 5,seconds 10;
 sid:1000004;
 rev:1;
 )
+#IDS RULES👆
+#IPS RULES 👇
 
 
-drop tcp any any -> any any (
+drop tcp any any -> any any ( 
 msg:"IPS: PORT SCAN BLOCKED";
 flags:S;
 detection_filter:track by_src,count 5, seconds 10;
