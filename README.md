@@ -40,9 +40,9 @@ Start IDS service
 📂 Project Structure
 
 Network-IDS/
-│── rules/
-│── logs/
-│── config/
+│── local.rules/
+│── snort.lua/
+│── snort 
 │── screenshots/
 │── README.md
 
