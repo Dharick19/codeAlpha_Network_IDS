@@ -66,6 +66,3 @@ Cybersecurity labs
 Resume / internship portfolio
 IDS learning and experimentation
 
-
-📜 Disclaimer
-This project is created strictly for educational and ethical purposes. Do not use it on production or unauthorized networks.
