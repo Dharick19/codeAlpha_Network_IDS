@@ -1,4 +1,4 @@
-HOME_NET = '192.168.xx.xx'. #your Ip address 
+HOME_NET = '192.168.187.xx/24' #IP ADDRESS OF YOU
 EXTERNAL_NET = '!$HOME_NET'
 
 
@@ -8,9 +8,13 @@ EXTERNAL_NET = '!$HOME_NET'
 
 ips =
 {
-    mode = inline,
+    mode = tap,
     rules = [[
         include /etc/snort/rules/local.rules
      ]]
 }
+
+
+alert_json = {file = true}
+
 
